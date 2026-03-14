@@ -1,0 +1,28 @@
+{
+  "endings": [
+    {
+      "id": "deportation",
+      "name": "🎉 大驱逐",
+      "trigger": "day >= 30",
+      "ending_type": "good",
+      "lecture": "这一切都是值得的，虽然你一无所有，但是你获得了自由",
+      "text": "「懂王当选了！」\n\n电视里传来欢呼声。\n新总统宣布：\n「所有非法移民，全部驱逐！」\n\n你被请上了飞机，\n免费机票，还有工作人员「护送」。\n\n身后是哭喊的同胞，\n前面是未知的「回家」。\n\n你赢了。\n虽然不知道为什么。\n\n【GOOD ENDING - 被驱逐的胜利】\n解锁成就：懂王保佑"
+    },
+    {
+      "id": "starve",
+      "name": "💀 饿死",
+      "trigger": "stamina <= 0 and money <= 0",
+      "ending_type": "bad",
+      "lecture": "您工作了 18 小时获得：自由呼吸权 +1",
+      "text": "你蜷缩在法拉盛地铁站的通风口，\n最后闻到的是别人吃剩的汉堡味道。\n\n手机里还有妈妈发来的微信：\n「儿子，钱够不够？不够妈再打点过来」\n\n你没有回复。\n\n【BAD ENDING - 饿死街头】\n解锁成就：沉默的儿子"
+    },
+    {
+      "id": "awakening",
+      "name": "🌟 觉醒",
+      "trigger": "len(hidden_clues) >= 3",
+      "ending_type": "hidden",
+      "lecture": "有时候，不知道才是幸福",
+      "text": "你拼凑起了所有的线索。\n\n所谓的「自由」，\n不过是一个精心设计的谎言。\n\n但你已经走得太远，\n回不了头了。\n\n你选择保持沉默，\n因为说出真相的代价，\n你比谁都清楚。\n\n【HIDDEN ENDING - 觉醒者】\n解锁成就：看透一切"
+    }
+  ]
+}

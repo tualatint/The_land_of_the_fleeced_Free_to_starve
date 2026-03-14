@@ -1,0 +1,77 @@
+{
+  "events": [
+    {
+      "id": "trump_speech",
+      "name": "📺 川普发言",
+      "description": "川普在集会上说：'我们要把非法移民全部送走！'",
+      "mtth": 8,
+      "weight": 60,
+      "trigger_condition": "day >= 10",
+      "outcomes": [
+        {
+          "probability": 0.7,
+          "description": "你感到一阵恐慌",
+          "effects": {"sanity": -20}
+        },
+        {
+          "probability": 0.3,
+          "description": "你冷笑：'反正也没什么可失去的'",
+          "effects": {"sanity": 5}
+        }
+      ],
+      "category": "political"
+    },
+    {
+      "id": "landlord_raise_rent",
+      "name": "💰 房东涨租",
+      "description": "房东通知：下个月起每月涨租 $200",
+      "mtth": 12,
+      "weight": 90,
+      "trigger_condition": "day >= 5",
+      "outcomes": [
+        {
+          "probability": 1.0,
+          "description": "你只能咬牙接受",
+          "effects": {"money": -200}
+        }
+      ],
+      "category": "survival"
+    },
+    {
+      "id": "get_sick",
+      "name": "🤒 生病",
+      "description": "你发烧了，需要看医生...",
+      "mtth": 10,
+      "weight": 80,
+      "trigger_condition": "stamina < 60",
+      "outcomes": [
+        {
+          "probability": 0.5,
+          "description": "你去了诊所，花了一笔钱",
+          "effects": {"money": -400, "stamina": 20}
+        },
+        {
+          "probability": 0.5,
+          "description": "你硬扛过去了",
+          "effects": {"stamina": -15, "sanity": -10}
+        }
+      ],
+      "category": "survival"
+    },
+    {
+      "id": "free_ending_speech",
+      "name": "🎓 自由的说教",
+      "description": "",
+      "mtth": 1,
+      "weight": 100,
+      "outcomes": [
+        {
+          "probability": 1.0,
+          "description": "这一切都是值得的，虽然你一无所有，但是你获得了自由",
+          "effects": {}
+        }
+      ],
+      "category": "lecture"
+    }
+  ]
+}

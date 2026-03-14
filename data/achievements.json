@@ -1,0 +1,46 @@
+{
+  "achievements": [
+    {
+      "id": "silent_son",
+      "name": "沉默的儿子",
+      "description": "达成饿死结局",
+      "condition": "ending == 'starve'"
+    },
+    {
+      "id": "trump_blessing",
+      "name": "懂王保佑",
+      "description": "达成大驱逐结局",
+      "condition": "ending == 'deportation'"
+    },
+    {
+      "id": "awakened_one",
+      "name": "看透一切",
+      "description": "达成觉醒结局",
+      "condition": "ending == 'awakening'"
+    },
+    {
+      "id": "social_beast",
+      "name": "社畜之王",
+      "description": "连续100天从事同一工作",
+      "condition": "same_job_days >= 100"
+    },
+    {
+      "id": "scammer",
+      "name": "韭菜勋章",
+      "description": "成功向同胞推销3种虚拟货币",
+      "condition": "scammed_count >= 3"
+    },
+    {
+      "id": "dragon_slayer",
+      "name": "屠龙者",
+      "description": "在论坛辩论中战胜AI水军",
+      "condition": "forum_wins >= 5"
+    },
+    {
+      "id": "freedom_warrior",
+      "name": "自由之子",
+      "description": "负债>$50000存活",
+      "condition": "debt > 50000 and day >= 30"
+    }
+  ]
+}
